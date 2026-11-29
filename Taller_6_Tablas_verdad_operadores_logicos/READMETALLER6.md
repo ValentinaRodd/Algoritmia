@@ -43,8 +43,8 @@ Las tablas de verdad importan porque las condiciones son el punto donde un progr
 ## 🔤 Convenciones
 
 - ✔️ **V** = Verdadero, ❌ **F** = Falso.
-- 🔠 Cuando una condición es larga, las variables se nombran con una letra y se indica la equivalencia al inicio de cada ejercicio.
-- 🖍️ Las filas marcadas en **negrita** son las que dan Verdadero.
+- Cuando una condición es larga, las variables se nombran con una letra y se indica la equivalencia al inicio de cada ejercicio.
+- Las filas marcadas en **negrita** son las que dan Verdadero.
 
 ---
 
@@ -56,7 +56,7 @@ Las tablas de verdad importan porque las condiciones son el punto donde un progr
 
 📌 **Condición:** `(edad >= 18) Y (tiene_licencia = Verdadero)`
 
-| 🎂 E (edad ≥ 18) | 🪪 L (tiene licencia) | ✅ E Y L |
+| E (edad ≥ 18) | L (tiene licencia) | E Y L |
 |:---:|:---:|:---:|
 | F | F | F |
 | F | V | F |
@@ -94,7 +94,7 @@ Fin
 
 📌 **Condición:** `(dia = "sábado") O (dia = "domingo")`
 
-| 🟨 S (es sábado) | 🟦 D (es domingo) | 🎉 S O D |
+| S (es sábado) | D (es domingo) | S O D |
 |:---:|:---:|:---:|
 | F | F | F |
 | F | V | **V** |
@@ -121,7 +121,7 @@ Fin
 
 </details>
 
-💡 **Conclusión:** Es fin de semana si el día es sábado o domingo. 🏖️ La fila V-V no ocurre en la realidad, pero la tabla la incluye porque el operador O la evaluaría como verdadera.
+💡 **Conclusión:** Es fin de semana si el día es sábado o domingo. La fila V-V no ocurre en la realidad, pero la tabla la incluye porque el operador O la evaluaría como verdadera.
 
 ---
 
@@ -129,7 +129,7 @@ Fin
 
 📌 **Condición:** `NO (esta_lloviendo)`
 
-| 🌧️ esta_lloviendo | ☀️ NO esta_lloviendo |
+| Esta_lloviendo | NO esta_lloviendo |
 |:---:|:---:|
 | F | **V** |
 | V | F |
@@ -154,7 +154,7 @@ Fin
 
 </details>
 
-💡 **Conclusión:** Puede salir sin paraguas solo cuando no llueve. ☂️
+💡 **Conclusión:** Puede salir sin paraguas solo cuando no llueve. 
 
 ---
 
@@ -162,7 +162,7 @@ Fin
 
 📌 **Condición:** `tengo_dinero Y NO (esta_cerrado)`
 
-| 💰 D (tengo dinero) | 🔒 C (está cerrado) | 🔓 NO C | 🛒 D Y NO C |
+| D (tengo dinero) | C (está cerrado) | NO C | D Y NO C |
 |:---:|:---:|:---:|:---:|
 | F | F | V | F |
 | F | V | F | F |
@@ -191,7 +191,7 @@ Fin
 
 </details>
 
-💡 **Conclusión:** Puede comprar solo si tiene dinero y la tienda está abierta. 🏪
+💡 **Conclusión:** Puede comprar solo si tiene dinero y la tienda está abierta. 
 
 ---
 
@@ -199,7 +199,7 @@ Fin
 
 📌 **Condición:** `NO (tengo_tarea) O (es_fin_de_semana)`
 
-| 📚 T (tengo tarea) | 🎮 F (fin de semana) | 🔄 NO T | 🎉 NO T O F |
+| T (tengo tarea) | F (fin de semana) | NO T | NO T O F |
 |:---:|:---:|:---:|:---:|
 | F | F | V | **V** |
 | F | V | V | **V** |
@@ -238,7 +238,7 @@ Fin
 
 📌 **Condición:** `password_correcta Y NO (cuenta_bloqueada)`
 
-| 🔑 password_correcta | 🚫 cuenta_bloqueada | 🔓 NO cuenta_bloqueada | 🏁 Resultado |
+| password_correcta | cuenta_bloqueada | NO cuenta_bloqueada | Resultado |
 |:---:|:---:|:---:|:---:|
 | F | F | V | F |
 | F | V | F | F |
@@ -275,7 +275,7 @@ Fin
 
 📌 **Condición:** `(compra_mayor_100 Y cliente_frecuente) O compra_mayor_200`
 
-| 🛍️ A (compra > 100) | ⭐ F (frecuente) | 💎 G (compra > 200) | A Y F | 🏷️ (A Y F) O G |
+| A (compra > 100) | F (frecuente) | G (compra > 200) | A Y F | (A Y F) O G |
 |:---:|:---:|:---:|:---:|:---:|
 | F | F | F | F | F |
 | F | F | V | F | **V** |
@@ -317,7 +317,7 @@ Fin
 
 📌 **Condición:** `(ingresos_mayores_1000 Y sin_deudas) O tiene_fiador`
 
-| 💵 I (ingresos > 1000) | 📉 S (sin deudas) | 🤝 Fi (fiador) | I Y S | 🏦 (I Y S) O Fi |
+| I (ingresos > 1000) | S (sin deudas) | Fi (fiador) | I Y S | (I Y S) O Fi |
 |:---:|:---:|:---:|:---:|:---:|
 | F | F | F | F | F |
 | F | F | V | F | **V** |
@@ -406,7 +406,7 @@ Fin
 
 📌 **Condición:** `(es_positivo Y es_par) O (es_negativo Y es_impar)`
 
-| ➕ P (positivo) | 2️⃣ Pa (par) | ➖ N (negativo) | 1️⃣ I (impar) | P Y Pa | N Y I | 🏁 Resultado |
+| P (positivo) | Pa (par) | N (negativo) | I (impar) | P Y Pa | N Y I | Resultado |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | F | F | F | F | F | F | F |
 | F | F | F | V | F | F | F |
@@ -456,13 +456,13 @@ Fin
 📌 **Condición original:** `usuario_correcto Y password_correcta Y NO (cuenta_bloqueada) Y (correo_verificado O telefono_verificado)`
 
 🧱 Para evitar 32 filas, agrupo en tres bloques:
-- **A** = `usuario_correcto Y password_correcta` 🔐
-- **B** = `NO cuenta_bloqueada` 🚫
-- **C** = `correo_verificado O telefono_verificado` 📧
+- **A** = `usuario_correcto Y password_correcta` 
+- **B** = `NO cuenta_bloqueada` 
+- **C** = `correo_verificado O telefono_verificado` 
 
 La condición queda como **A Y B Y C**.
 
-| 🔐 A (credenciales) | 🚫 B (no bloqueada) | 📧 C (verificado) | 🏁 Resultado |
+| A (credenciales) | B (no bloqueada) | C (verificado) | Resultado |
 |:---:|:---:|:---:|:---:|
 | F | F | F | F |
 | F | F | V | F |
@@ -510,7 +510,7 @@ Fin
 
 📌 **Condición:** `(promedio_ge_8_5 Y sin_reprobadas) O (promedio_ge_9_0 Y tiene_publicaciones)`
 
-| 📊 Pa (≥ 8.5) | ✅ S (sin reprobadas) | 🏆 Pb (≥ 9.0) | 📰 T (publicaciones) | Pa Y S | Pb Y T | 🏁 Resultado |
+| Pa (≥ 8.5) | S (sin reprobadas) | Pb (≥ 9.0) | T (publicaciones) | Pa Y S | Pb Y T | Resultado |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | F | F | F | F | F | F | F |
 | F | F | F | V | F | F | F |
@@ -562,7 +562,7 @@ Fin
 
 📌 **Condición:** `(tiene_invitacion Y es_mayor) O (es_socio Y NO (acompanado_menores))`
 
-| 🎟️ I (invitación) | 🔞 M (mayor) | 🪪 S (socio) | 👶 Me (con menores) | I Y M | S Y NO Me | 🏁 Resultado |
+| I (invitación) | M (mayor) | S (socio) | Me (con menores) | I Y M | S Y NO Me | Resultado |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | F | F | F | F | F | F | F |
 | F | F | F | V | F | F | F |
@@ -617,7 +617,7 @@ Fin
 
 🔒 Son cuatro variables (16 combinaciones), pero como todo va unido por **Y**, solo una fila da Verdadero.
 
-| 📏 longitud_ok | 🔠 mayúscula | 🔢 número | ✨ especial | 🏁 Resultado |
+| longitud_ok | mayúscula | número | especial | Resultado |
 |:---:|:---:|:---:|:---:|:---:|
 | F | F | F | F | F |
 | ... | ... | ... | ... | F |
@@ -662,7 +662,7 @@ Fin
 
 📌 **Condición:** `(temp_mayor_40 Y humedad_mayor_80) O (temp_menor_0 Y viento_fuerte)`
 
-| 🥵 a (temp > 40) | 💧 b (humedad > 80) | 🥶 c (temp < 0) | 🌬️ d (viento fuerte) | a Y b | c Y d | 🏁 Resultado |
+| a (temp > 40) | b (humedad > 80) | c (temp < 0) | d (viento fuerte) | a Y b | c Y d | Resultado |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | F | F | F | F | F | F | F |
 | F | F | F | V | F | F | F |
@@ -714,5 +714,5 @@ Fin
 
 Lo más difícil no fue el resultado final, sino ordenar bien las combinaciones y no olvidar ninguna para que quedaran bien. Con cuatro variables, una fila mal escrita cambia todo. Agrupar variables (como en el ejercicio 11) y descartar filas que no se dan en la realidad hace el trabajo manejable sin perder rigor.
 
-🚦 Las condiciones son el punto donde un programa decide qué hacer, y un error ahí puede dejar entrar a quien no debía o bloquear a quien sí. Escribir la tabla antes del código funciona como prueba previa: cada fila es un caso que el programa debe manejar bien.
+Las condiciones son el punto donde un programa decide qué hacer, y un error ahí puede dejar entrar a quien no debía o bloquear a quien sí. Escribir la tabla antes del código funciona como prueba previa: cada fila es un caso que el programa debe manejar bien.
 
